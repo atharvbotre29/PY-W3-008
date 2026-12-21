@@ -1,0 +1,11 @@
+product_id,product_name,category,supplier_id,unit_cost,selling_price,current_stock,reorder_level,lead_time_days
+P001,Laptop,Electronics,S001,35000,42000,45,20,7
+P002,Wireless Mouse,Accessories,S002,350,599,120,40,5
+P003,Keyboard,Accessories,S002,700,999,80,30,6
+P004,Monitor,Electronics,S003,8500,11000,25,15,10
+P005,USB Cable,Accessories,S004,100,199,200,50,4
+P006,Printer,Electronics,S003,12000,15500,12,10,12
+P007,Headphones,Audio,S005,1500,2299,60,25,8
+P008,Webcam,Accessories,S004,1800,2499,35,15,6
+P009,Speaker,Audio,S005,2200,2999,18,12,9
+P010,External Hard Drive,Storage,S006,4500,5999,30,15,7
